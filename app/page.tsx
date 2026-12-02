@@ -5,9 +5,13 @@ import { Deal } from "@/lib/deals";
 import { loadDeals, saveDeals } from "@/lib/storage";
 import GraveyardBoard from "@/components/GraveyardBoard";
 import DealForm from "@/components/DealForm";
+import ResurrectedList from "@/components/ResurrectedList";
+import ResurrectModal from "@/components/ResurrectModal";
 
 export default function Home() {
   const [deals, setDeals] = useState<Deal[]>([]);
+  // The deal whose template picker is currently open (null = closed)
+  const [modalDeal, setModalDeal] = useState<Deal | null>(null);
 
   // Load from localStorage on mount (client-only)
   useEffect(() => {
@@ -21,21 +25,38 @@ export default function Home() {
     }
   }, [deals]);
 
+  // R5 — sets status to archived, removes from board; archived deals stay out of stats
   function handleLayToRest(id: string) {
     setDeals((prev) =>
       prev.map((d) => (d.id === id ? { ...d, status: "archived" } : d))
     );
   }
 
+  // R6 — sets status to resurrected, stamps resurrectedAt, opens template picker
   function handleResurrect(id: string) {
-    setDeals((prev) =>
-      prev.map((d) =>
+    setDeals((prev) => {
+      const updated = prev.map((d) =>
         d.id === id
           ? {
               ...d,
-              status: "resurrected",
+              status: "resurrected" as const,
               resurrectedAt: new Date().toISOString(),
             }
+          : d
+      );
+      // Open the modal for the deal that was just resurrected
+      const resurrected = updated.find((d) => d.id === id) ?? null;
+      setModalDeal(resurrected);
+      return updated;
+    });
+  }
+
+  // R6 — returns a resurrected deal to buried, clears resurrectedAt
+  function handleBuryAgain(id: string) {
+    setDeals((prev) =>
+      prev.map((d) =>
+        d.id === id
+          ? { ...d, status: "buried" as const, resurrectedAt: null }
           : d
       )
     );
@@ -66,7 +87,13 @@ export default function Home() {
           onLayToRest={handleLayToRest}
           onResurrect={handleResurrect}
         />
+
+        <ResurrectedList deals={deals} onBuryAgain={handleBuryAgain} />
       </main>
+
+      {modalDeal && (
+        <ResurrectModal deal={modalDeal} onClose={() => setModalDeal(null)} />
+      )}
     </div>
   );
 }

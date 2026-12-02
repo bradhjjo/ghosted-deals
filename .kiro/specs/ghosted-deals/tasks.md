@@ -53,23 +53,23 @@
 
 ## Phase 4 — Bury / resurrect actions
 
-- [ ] 13. Implement "Lay to Rest": sets status to `archived`, removes the
+- [x] 13. Implement "Lay to Rest": sets status to `archived`, removes the
       card from the board, persists; archived deals stay out of stats. (R5)
-- [ ] 14. Implement "Resurrect": sets status to `resurrected`, stamps
+- [x] 14. Implement "Resurrect": sets status to `resurrected`, stamps
       `resurrectedAt`, persists, and opens the template picker modal. (R6, R7)
-- [ ] 15. Build `components/ResurrectedList.tsx`: "Returned from the Dead"
+- [x] 15. Build `components/ResurrectedList.tsx`: "Returned from the Dead"
       section, most recently resurrected first, each with a "Bury Again"
       button that returns the deal to `buried` and clears
       `resurrectedAt`. (R6)
 
 ## Phase 5 — Follow-up email templates
 
-- [ ] 16. Create `lib/templates.ts`: exactly 3 templates (Polite Nudge,
+- [x] 16. Create `lib/templates.ts`: exactly 3 templates (Polite Nudge,
       Value Proposition, Breakup) with `{{firstName}}`, `{{company}}`,
       `{{amount}}` placeholders; each under ~120 words, plain text. (R7)
-- [ ] 17. Build `components/ResurrectModal.tsx`: template picker with
+- [x] 17. Build `components/ResurrectModal.tsx`: template picker with
       live preview rendered from the deal's data. (R7)
-- [ ] 18. Implement copy-to-clipboard in the modal with a visible "Copied"
+- [x] 18. Implement copy-to-clipboard in the modal with a visible "Copied"
       confirmation (`aria-live`). (R7, R10)
 
 ## Phase 6 — Stats, theme, and polish
