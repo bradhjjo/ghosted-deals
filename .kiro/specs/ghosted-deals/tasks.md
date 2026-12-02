@@ -34,13 +34,13 @@
 
 ## Phase 2 — Graveyard board
 
-- [ ] 8. Build `components/GraveyardBoard.tsx`: grid of buried deals
+- [x] 8. Build `components/GraveyardBoard.tsx`: grid of buried deals
       sorted by ghosted days descending; empty state
       ("The graveyard is quiet… for now.") when none are buried. (R1)
-- [ ] 9. Build `components/TombstoneCard.tsx`: company, contact, amount
+- [x] 9. Build `components/TombstoneCard.tsx`: company, contact, amount
       (USD), last contact date, ghosted days, haunting-level badge with
       severity color; "Lay to Rest" and "Resurrect" buttons. (R2, R5, R6)
-- [ ] 10. Wire the board into `app/page.tsx` with state as the single
+- [x] 10. Wire the board into `app/page.tsx` with state as the single
       source of truth; confirm adding a deal re-renders the board. (R1)
 
 ## Phase 3 — Add deal
