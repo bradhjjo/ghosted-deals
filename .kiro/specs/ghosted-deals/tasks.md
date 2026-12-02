@@ -45,10 +45,10 @@
 
 ## Phase 3 — Add deal
 
-- [ ] 11. Build `components/DealForm.tsx`: fields company, contact name,
+- [x] 11. Build `components/DealForm.tsx`: fields company, contact name,
       amount, last contact date; inline validation errors; reject invalid
       submissions without creating a deal. (R3, R10)
-- [ ] 12. Wire the form to state + storage: a valid submission creates a
+- [x] 12. Wire the form to state + storage: a valid submission creates a
       buried deal, persists immediately, and appears on the board. (R3, R4)
 
 ## Phase 4 — Bury / resurrect actions

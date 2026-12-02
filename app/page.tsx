@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Deal } from "@/lib/deals";
 import { loadDeals, saveDeals } from "@/lib/storage";
 import GraveyardBoard from "@/components/GraveyardBoard";
+import DealForm from "@/components/DealForm";
 
 export default function Home() {
   const [deals, setDeals] = useState<Deal[]>([]);
@@ -40,6 +41,10 @@ export default function Home() {
     );
   }
 
+  function handleAddDeal(deal: Deal) {
+    setDeals((prev) => [...prev, deal]);
+  }
+
   return (
     <div className="min-h-screen bg-[#0a0a1f] text-gray-100">
       <header className="border-b border-gray-700/50 bg-[#0a0a1f]/80 px-6 py-8 text-center">
@@ -52,6 +57,10 @@ export default function Home() {
       </header>
 
       <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+        <div className="mb-10">
+          <DealForm onAddDeal={handleAddDeal} />
+        </div>
+
         <GraveyardBoard
           deals={deals}
           onLayToRest={handleLayToRest}
