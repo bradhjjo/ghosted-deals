@@ -22,14 +22,14 @@
 
 ## Phase 1 — Data layer
 
-- [ ] 5. Create `lib/deals.ts`: `Deal` type, `DealStatus`, `ghostedDays()`,
+- [x] 5. Create `lib/deals.ts`: `Deal` type, `DealStatus`, `ghostedDays()`,
       `hauntingLevel()` (thresholds per R2), and the 6-deal seed data with
       dates computed relative to today so all four haunting levels appear.
       (R2, R4)
-- [ ] 6. Create `lib/storage.ts`: load/save `ghosted-deals:v1` in
+- [x] 6. Create `lib/storage.ts`: load/save `ghosted-deals:v1` in
       localStorage; on empty storage seed 6 deals; on corrupt/unparsable
       data fall back to seed data instead of crashing. (R4, R11)
-- [ ] 7. Add stats helpers to `lib/deals.ts`: `totalBuriedValue()`,
+- [x] 7. Add stats helpers to `lib/deals.ts`: `totalBuriedValue()`,
       `oldestGhost()`, `resurrectionRate()` per R8 definitions. (R8)
 
 ## Phase 2 — Graveyard board
