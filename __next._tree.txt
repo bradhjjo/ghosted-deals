@@ -1,0 +1,5 @@
+:HL["/ghosted-deals/_next/static/chunks/2o5uv_4r_afly.css","style"]
+:HL["/ghosted-deals/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ghosted-deals/_next/static/media/8203dc14f14c039e-s.p.0v51jyfbb78ts.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"OP9iJRkoOkZHLKCAGNDxp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

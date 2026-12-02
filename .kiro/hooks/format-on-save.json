@@ -1,1 +1,0 @@
-{"hooks":[{"action":{"command":"npx prettier --write {{filePath}}","type":"command"},"description":"Run Prettier on TypeScript, TSX, and CSS files whenever the Kiro agent saves or edits one.","enabled":true,"matcher":"\\.(ts|tsx|css)$","name":"format-on-save","timeout":60,"trigger":"PostFileSave"}],"version":"v1"}
