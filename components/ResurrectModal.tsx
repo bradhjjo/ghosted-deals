@@ -88,7 +88,7 @@ export default function ResurrectModal({ deal, onClose }: ResurrectModalProps) {
         {/* Header */}
         <div className="flex items-start justify-between gap-4">
           <div>
-            <h2 className="text-xl font-bold text-green-400">
+            <h2 className="font-display text-2xl font-normal text-green-400">
               👻 Returned from the Dead
             </h2>
             <p className="mt-0.5 text-sm text-gray-400">

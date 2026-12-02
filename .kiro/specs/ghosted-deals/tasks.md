@@ -74,16 +74,16 @@
 
 ## Phase 6 — Stats, theme, and polish
 
-- [ ] 19. Build `components/StatsBar.tsx`: total buried value, oldest
+- [x] 19. Build `components/StatsBar.tsx`: total buried value, oldest
       ghost (company + days, or "—"), resurrection rate %; recompute on
       every state change. (R8)
-- [ ] 20. Apply the graveyard theme per design.md §6: navy/purple
+- [x] 20. Apply the graveyard theme per design.md §6: navy/purple
       gradient, fog + moon header, arched tombstone cards, ghost-green
       accent, severity badge colors, display font for headings. (R9)
-- [ ] 21. Responsive + accessibility pass: 1-col layout at 360px, 3-col
+- [x] 21. Responsive + accessibility pass: 1-col layout at 360px, 3-col
       at desktop; labels on all fields; visible focus states; contrast
       check on all text. (R10)
-- [ ] 22. Final QA: `npm run build` passes with no errors; no console
+- [x] 22. Final QA: `npm run build` passes with no errors; no console
       errors on load; seed → add → resurrect → copy → lay-to-rest flow
       works end to end; reload persists state. (R1–R11)
 

@@ -15,14 +15,11 @@ export interface Deal {
 }
 
 /** Whole days elapsed since lastContactDate, minimum 0. */
-export function ghostedDays(deal: Deal, today: Date = new Date()): number {
+export function ghostedDays(deal: Deal, today?: Date): number {
+  const ref = today ?? new Date();
   const last = new Date(deal.lastContactDate);
   // Zero out time components to get a clean day diff
-  const todayMs = Date.UTC(
-    today.getFullYear(),
-    today.getMonth(),
-    today.getDate()
-  );
+  const todayMs = Date.UTC(ref.getFullYear(), ref.getMonth(), ref.getDate());
   const lastMs = Date.UTC(last.getFullYear(), last.getMonth(), last.getDate());
   return Math.max(0, Math.floor((todayMs - lastMs) / (1000 * 60 * 60 * 24)));
 }
@@ -131,14 +128,15 @@ export function totalBuriedValue(deals: Deal[]): number {
  */
 export function oldestGhost(
   deals: Deal[],
-  today: Date = new Date()
+  today?: Date
 ): { company: string; days: number } | null {
   const buried = deals.filter((d) => d.status === "buried");
   if (buried.length === 0) return null;
+  const ref = today ?? new Date();
   const oldest = buried.reduce((prev, curr) =>
-    ghostedDays(curr, today) > ghostedDays(prev, today) ? curr : prev
+    ghostedDays(curr, ref) > ghostedDays(prev, ref) ? curr : prev
   );
-  return { company: oldest.company, days: ghostedDays(oldest, today) };
+  return { company: oldest.company, days: ghostedDays(oldest, ref) };
 }
 
 /**

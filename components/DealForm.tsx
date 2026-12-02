@@ -69,9 +69,9 @@ export default function DealForm({ onAddDeal }: DealFormProps) {
   return (
     <section
       aria-label="Add a deal"
-      className="rounded-lg border border-gray-700/50 bg-[#17132b] px-6 py-6"
+      className="rounded-lg border border-purple-700/30 bg-[#17132b] px-6 py-6 shadow-lg"
     >
-      <h2 className="mb-5 text-lg font-semibold text-green-400">
+      <h2 className="font-display mb-5 text-2xl font-normal text-green-400">
         ⚰️ Bury a New Deal
       </h2>
 

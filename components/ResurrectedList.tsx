@@ -28,7 +28,7 @@ export default function ResurrectedList({
 
   return (
     <section aria-label="Returned from the Dead" className="mt-12">
-      <h2 className="mb-6 text-center text-2xl font-bold tracking-tight text-green-400">
+      <h2 className="font-display mb-6 text-center text-3xl font-normal text-green-400">
         💀 Returned from the Dead
       </h2>
 

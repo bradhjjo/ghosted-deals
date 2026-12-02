@@ -6,6 +6,7 @@ interface TombstoneCardProps {
   onResurrect: (id: string) => void;
 }
 
+// Badge colors: severity deepens whisper gray → pale green → amber → blood red
 const BADGE_STYLES: Record<HauntingLevel, string> = {
   "Faint Whisper": "bg-gray-500/20 text-gray-300 border-gray-500/40",
   "Restless Spirit": "bg-green-500/20 text-green-300 border-green-500/40",
@@ -30,19 +31,19 @@ export default function TombstoneCard({
 
   return (
     <article
-      className="flex flex-col gap-3 rounded-t-[40%] border border-gray-600/40 bg-[#17132b] px-5 pt-7 pb-5 shadow-lg"
+      className="flex flex-col gap-3 rounded-t-[45%] border border-gray-600/40 bg-[#17132b] px-5 pt-8 pb-5 shadow-[0_4px_24px_rgba(0,0,0,0.5),inset_0_1px_0_rgba(255,255,255,0.04)]"
       aria-label={`${deal.company} tombstone`}
     >
-      {/* Company name — engraved style */}
-      <h2 className="text-center font-mono text-lg font-bold tracking-widest text-gray-100 uppercase">
+      {/* Company name — engraved style using display font */}
+      <h2 className="font-display text-center text-xl font-normal tracking-widest text-gray-100">
         {deal.company}
       </h2>
 
-      {/* Divider */}
-      <div className="mx-auto h-px w-3/4 bg-gray-600/50" />
+      {/* Stone divider */}
+      <div className="mx-auto h-px w-3/4 bg-gradient-to-r from-transparent via-gray-600/60 to-transparent" />
 
       {/* Deal details */}
-      <dl className="flex flex-col gap-1 text-sm text-gray-300">
+      <dl className="flex flex-col gap-1.5 text-sm text-gray-300">
         <div className="flex justify-between">
           <dt className="text-gray-500">Contact</dt>
           <dd>{deal.contactName}</dd>
@@ -86,7 +87,7 @@ export default function TombstoneCard({
         <button
           type="button"
           onClick={() => onResurrect(deal.id)}
-          className="flex-1 rounded border border-green-600/50 bg-green-700/20 px-3 py-1.5 text-xs text-green-300 transition-colors hover:bg-green-700/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-400"
+          className="flex-1 rounded border border-green-600/50 bg-green-700/20 px-3 py-1.5 text-xs font-semibold text-green-300 transition-colors hover:bg-green-700/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-400"
         >
           Resurrect
         </button>
