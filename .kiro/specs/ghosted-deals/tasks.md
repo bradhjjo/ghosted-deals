@@ -8,13 +8,13 @@
 
 ## Phase 0 — Setup
 
-- [ ] 1. Scaffold the app with `create-next-app` (Next.js App Router,
+- [x] 1. Scaffold the app with `create-next-app` (Next.js App Router,
       TypeScript, Tailwind CSS, no `src/` dir, App Router only). Verify
       `npm run dev` serves the starter page.
-- [ ] 2. Add `.gitignore` (node_modules, `.next/`, env files, OS files).
+- [x] 2. Add `.gitignore` (node_modules, `.next/`, env files, OS files).
       Confirm `.kiro/` is NOT ignored — the Kiroween submission requires
       it tracked.
-- [ ] 3. Install and configure Prettier (+ `prettier-plugin-tailwindcss`).
+- [x] 3. Install and configure Prettier (+ `prettier-plugin-tailwindcss`).
       Verify `.kiro/hooks/format-on-save.json` loads (save a `.tsx` file
       and confirm formatting applies).
 - [ ] 4. Create the Vercel project and link it (`vercel link`). Do not
