@@ -29,3 +29,5 @@ next-env.d.ts
 
 # NOTE: .kiro/ must stay tracked — the Kiroween submission requires the
 # /.kiro directory at the repo root. Never add it here.
+# Local secrets written by `elevenlabs onboard`
+/.env

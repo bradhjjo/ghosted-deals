@@ -12,7 +12,7 @@
 
 ### 0:15–0:50 — 시드 딜 목록 + 통계 (35초)
 - 샷: 상단 통계 바(묻힌 총액, 가장 오래된 유령, 부활률) → 묘비 카드 하나 클릭/호버해서 상세 보여주기 (회사명, 담당자, 금액, 마지막 접촉일, 고스트된 지 N일, haunting level).
-- 내레이션: "Six deals are already buried here, worth [총액] dollars. The stats bar shows the total buried value, the oldest ghost — [N] days silent — and the resurrection rate. Each tombstone shows the company, the contact, the deal value, and how long it's been haunting you."
+- 내레이션: "Six deals are already buried here, worth 306,700 dollars. The stats bar shows the total buried value, the oldest ghost — 92 days silent — and the resurrection rate. Each tombstone shows the company, the contact, the deal value, and how long it's been haunting you."
 
 ### 0:50–1:20 — 딜 추가 (30초)
 - 샷: "Bury a deal" / 딜 추가 폼 열기 → 회사명·담당자·금액·마지막 접촉일 입력 → 저장 → 새 묘비가 무덤에 나타나는 것.
